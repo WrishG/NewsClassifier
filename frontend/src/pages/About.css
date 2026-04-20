@@ -1,0 +1,73 @@
+/* About Page */
+.about-page { }
+.about-header { margin-bottom: 60px; }
+.about-header h1 { font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 800; margin-bottom: 10px; }
+.about-sub { color: var(--text-secondary); max-width: 560px; }
+
+.about-section { margin-bottom: 72px; }
+
+/* Pipeline */
+.pipeline-list { display: flex; flex-direction: column; gap: 16px; }
+.pipeline-item {
+  display: flex;
+  gap: 24px;
+  padding: 24px;
+  align-items: flex-start;
+}
+.pi-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+.pi-icon { font-size: 2rem; }
+.pi-connector {
+  width: 2px;
+  flex: 1;
+  min-height: 20px;
+  background: linear-gradient(to bottom, var(--accent-blue), transparent);
+  margin-top: 8px;
+}
+.pipeline-item:last-child .pi-connector { display: none; }
+.pi-content { flex: 1; }
+.pi-step { font-size: 11px; font-weight: 700; color: var(--accent-blue); letter-spacing: 1.5px; text-transform: uppercase; margin-bottom: 4px; }
+.pi-title { font-size: 1.1rem; font-weight: 700; margin-bottom: 6px; }
+.pi-desc { font-size: 14px; color: var(--text-secondary); line-height: 1.7; }
+
+/* Papers */
+.papers-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.paper-card { padding: 28px; }
+.paper-title { font-size: 1rem; font-weight: 700; color: var(--text-primary); margin-bottom: 10px; }
+.paper-ref { font-size: 12px; color: var(--text-muted); line-height: 1.6; font-style: italic; }
+.paper-note { font-size: 13px; color: var(--text-secondary); }
+
+/* Tech Grid */
+.tech-grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 16px; }
+.tech-card { padding: 24px 20px; }
+.tech-cat { font-size: 13px; font-weight: 700; color: var(--accent-blue); margin-bottom: 14px; }
+.tech-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.tech-item { font-size: 13px; color: var(--text-secondary); display: flex; align-items: center; gap: 8px; }
+.tech-dot {
+  width: 6px; height: 6px;
+  background: var(--accent-violet);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* Metrics */
+.metrics-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.metric-card { text-align: center; padding: 28px 20px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.metric-icon { font-size: 2rem; }
+.metric-name { font-size: 14px; font-weight: 600; color: var(--text-primary); }
+.metric-target { font-size: 1.8rem; font-weight: 800; font-family: var(--font-display); }
+.metric-desc { font-size: 12px; color: var(--text-muted); line-height: 1.5; }
+
+@media (max-width: 1024px) {
+  .tech-grid { grid-template-columns: repeat(3, 1fr); }
+  .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 768px) {
+  .papers-grid { grid-template-columns: 1fr; }
+  .tech-grid { grid-template-columns: repeat(2, 1fr); }
+  .metrics-grid { grid-template-columns: repeat(2, 1fr); }
+}
