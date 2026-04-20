@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "category": "Politics",
+    "title": "Government Announces Major Economic Reform Package",
+    "text": "The government today unveiled a sweeping economic reform package worth $50 billion, aimed at reducing the national fiscal deficit by 2% over the next fiscal year. Finance Minister announced that the reforms include tax restructuring, increased public investment in infrastructure, and social welfare expansions. The opposition has called for an emergency debate in parliament, criticizing the policy as too little too late. Economists largely welcome the move but warn implementation challenges could derail targets.",
+    "keywords": ["government", "economic", "reform", "fiscal", "parliament", "policy"],
+    "summary": "The government unveiled a $50 billion economic reform package to reduce fiscal deficit, with opposition demanding parliamentary debate.",
+    "confidence": 0.93
+  },
+  {
+    "id": 2,
+    "category": "Sports",
+    "title": "National Cricket Team Wins Thriller in Final Over",
+    "text": "In an electrifying final at Eden Gardens, the national cricket team clinched a stunning victory by chasing down 320 runs in the last over, finishing with 321 for 9 wickets. The captain scored an unbeaten 96 off 58 balls, making him the Player of the Match. The win seals India's spot in the World Cup semifinals with a match to spare. The crowd of 68,000 fans erupted as the final boundary was hit off the last ball of the innings.",
+    "keywords": ["cricket", "match", "captain", "wickets", "World Cup", "victory"],
+    "summary": "The national cricket team won a nail-biting game, chasing 320 runs in the final over to book a semifinal spot.",
+    "confidence": 0.96
+  },
+  {
+    "id": 3,
+    "category": "Technology",
+    "title": "OpenAI Releases GPT-5 With Human-Level Reasoning",
+    "text": "OpenAI has officially launched GPT-5, its most powerful large language model to date. The model claims to surpass human-level performance on a range of benchmarks including mathematics, scientific reasoning, and software engineering tasks. GPT-5 is available through the OpenAI API and ChatGPT Plus, priced at $20/month. Competing labs including Anthropic and Google DeepMind have already announced upcoming model releases in response. Privacy advocates raise concerns over potential misuse in disinformation campaigns.",
+    "keywords": ["OpenAI", "GPT-5", "AI", "language model", "benchmark", "API"],
+    "summary": "OpenAI launched GPT-5, claiming human-level performance on math and reasoning benchmarks, now available via API.",
+    "confidence": 0.91
+  },
+  {
+    "id": 4,
+    "category": "Business",
+    "title": "Apple Posts Record Q3 Earnings Driven by iPhone and Services",
+    "text": "Apple Inc. reported record-breaking third-quarter earnings of $90 billion in revenue, beating Wall Street expectations by a wide margin. The iPhone 15 series was the primary growth driver, while the services segment — including Apple Music, iCloud, and App Store — contributed 25% of total revenue for the first time. CEO Tim Cook attributed the growth to strong emerging market penetration, particularly in India and Southeast Asia. Apple's stock rose 4.2% in after-hours trading following the announcement.",
+    "keywords": ["Apple", "earnings", "revenue", "iPhone", "services", "stock"],
+    "summary": "Apple reported $90 billion in Q3 revenue, driven by iPhone 15 sales and a record-high services segment at 25% of revenue.",
+    "confidence": 0.89
+  },
+  {
+    "id": 5,
+    "category": "Entertainment",
+    "title": "Bollywood Blockbuster Crosses ₹1000 Crore in 12 Days",
+    "text": "Shah Rukh Khan's latest action thriller has become only the third Bollywood film in history to cross the ₹1000 crore mark globally, achieving the milestone in just 12 days. The film, directed by Siddharth Anand, shattered opening weekend records in North America and the UK, where the Indian diaspora turned out in record numbers. Critics praised its high-octane action sequences and SRK's performance, while the film's music has dominated streaming charts across platforms including Spotify and Apple Music.",
+    "keywords": ["Shah Rukh Khan", "Bollywood", "film", "box office", "crore", "record"],
+    "summary": "SRK's new action film crossed ₹1000 crore worldwide in 12 days, shattering Bollywood box office records.",
+    "confidence": 0.94
+  },
+  {
+    "id": 6,
+    "category": "Technology",
+    "title": "Google DeepMind Achieves Breakthrough in Protein Folding",
+    "text": "Google DeepMind has announced a major breakthrough with AlphaFold 3, capable of predicting the structure of virtually all biological molecules including DNA, RNA, and proteins with unprecedented accuracy. The model was released open-source under a research license. Scientists at Cambridge and MIT say the tool could compress decades of drug discovery timelines into years. The paper was published in Nature and was accompanied by a massive new database of over 200 million predicted structures.",
+    "keywords": ["DeepMind", "AlphaFold", "protein", "biology", "drug discovery", "AI"],
+    "summary": "DeepMind's AlphaFold 3 predicts structures of biological molecules with high accuracy, potentially accelerating drug discovery.",
+    "confidence": 0.90
+  },
+  {
+    "id": 7,
+    "category": "Politics",
+    "title": "UN Climate Summit Ends With Historic Carbon Pledge",
+    "text": "The United Nations Climate Summit concluded in Geneva yesterday with 147 nations signing the landmark Green Future Accord, pledging to achieve net-zero carbon emissions by 2050. The agreement includes a $200 billion annual fund to support developing nations in transitioning away from fossil fuels. However, environmental activists criticized the deal for lacking binding enforcement mechanisms. India and China secured exemptions for their coal sectors until 2040, drawing sharp criticism from Pacific Island nations facing rising sea levels.",
+    "keywords": ["UN", "climate", "carbon", "emissions", "accord", "fossil fuels"],
+    "summary": "147 nations signed the Green Future Accord at the UN Climate Summit, pledging net-zero emissions by 2050 with a $200B support fund.",
+    "confidence": 0.92
+  },
+  {
+    "id": 8,
+    "category": "Business",
+    "title": "Tesla Launches $25000 Model 2, Eyes Mass Market",
+    "text": "Tesla unveiled its long-awaited Model 2 electric vehicle priced at $25,000, marking the company's most aggressive move yet into the mass consumer market. The compact sedan offers a range of 280 miles per charge and is expected to ship in mid-2025 from Tesla's Gigafactory in Texas. CEO Elon Musk said the Model 2 is designed to compete directly with Toyota Corolla and Honda Civic. Pre-orders surpassed 500,000 within 24 hours of the announcement, with an estimated delivery wait of 8–12 months.",
+    "keywords": ["Tesla", "Model 2", "electric vehicle", "Elon Musk", "Gigafactory", "pre-orders"],
+    "summary": "Tesla unveiled the $25,000 Model 2 EV targeting the mass market, with 500,000 pre-orders within 24 hours of announcement.",
+    "confidence": 0.88
+  },
+  {
+    "id": 9,
+    "category": "Sports",
+    "title": "FC Barcelona Signs Teenage Sensation for €80M",
+    "text": "FC Barcelona has completed the signing of 18-year-old Brazilian forward Gabriel Moura from Flamengo for a reported fee of €80 million, making it the biggest transfer of the January window. Moura, who has been described as the 'next Neymar' by Brazilian press, scored 22 goals in 30 appearances this season. He will wear the number 11 shirt and is expected to make his debut in the upcoming El Clásico against Real Madrid. Fans gathered outside Camp Nou to welcome the record teenage transfer.",
+    "keywords": ["Barcelona", "football", "transfer", "Brazilian", "El Clasico", "signing"],
+    "summary": "Barcelona signed 18-year-old Brazilian Gabriel Moura for €80M, their biggest January transfer, ahead of El Clásico.",
+    "confidence": 0.95
+  },
+  {
+    "id": 10,
+    "category": "Entertainment",
+    "title": "Grammy Awards 2025 — Full List of Winners",
+    "text": "The 67th Grammy Awards ceremony was held at the Crypto.com Arena in Los Angeles. Beyoncé led the night with four wins including Album of the Year for her country-influenced 'Cowboy Carter', making her the most Grammy-awarded artist in history with 32 wins. Taylor Swift won Song of the Year for 'The Tortured Poets Department'. Newcomer Sabrina Carpenter picked up Best New Artist. The ceremony was marked by a surprise reunion performance by Destiny's Child, bringing the audience to their feet.",
+    "keywords": ["Grammy", "Beyonce", "Taylor Swift", "awards", "music", "Album of the Year"],
+    "summary": "Beyoncé swept the Grammys with 4 wins including Album of the Year, becoming the most awarded artist in history with 32 total Grammys.",
+    "confidence": 0.93
+  }
+]
